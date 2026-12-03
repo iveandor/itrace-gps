@@ -48,7 +48,7 @@
       "name": "초1 혼자 하교·혼자 학원 가기 전 부모 체크리스트",
       "description": "혼자 하교·혼자 학원 가기를 시작하기 전 준비 신호, 단계별 연습, 통학로 점검, 아이와 정할 약속, 입학 전 준비, 제시간에 안 왔을 때 대응",
       "inLanguage": "ko-KR",
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-03",
       "isPartOf": { "@id": "https://itrace.iveandor.com/#website" }
     },
     {
@@ -206,6 +206,7 @@
   .prep-card__links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
   .store-link { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px var(--line-strong); font-size: 12.5px; font-weight: 600; color: var(--ink); }
   .store-link { transition: box-shadow .15s, transform .15s; }
+  .prep-card .store-link { min-height: 44px; }
   .store-link:hover { box-shadow: inset 0 0 0 1.5px var(--ink); transform: translateY(-1px); }
   .store-link svg { width: 13px; height: 13px; color: var(--ink-muted); }
 
@@ -327,6 +328,7 @@
 
   @media (max-width: 1000px) {
     .doc { grid-template-columns: 1fr; gap: 32px; padding: 32px 0 64px; }
+    .toc { position: static; max-height: none; overflow: visible; }
     .toc__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; }
     .toc__aside { display: none; }
   }
@@ -387,7 +389,7 @@
       경찰청·교육청 등 공공기관의 안전 수칙을 참고해, 혼자 하교·혼자 학원 가기를 시작하기 전에 확인할 것을 순서대로 정리했습니다.
     </p>
     <div class="ph__meta">
-      <span class="item"><span class="dot"></span>최종 수정일 <strong>2026. 11. 18.</strong></span>
+      <span class="item"><span class="dot"></span>최종 수정일 <strong>2026. 12. 3.</strong></span>
       <span class="item"><span class="dot"></span>대상 <strong>초등 저학년 보호자</strong></span>
       <span class="item"><span class="dot"></span>출처 <strong>글 끝의 참고 자료</strong></span>
     </div>
@@ -597,6 +599,14 @@
             <p>아이 폰에서 초대 코드를 입력하고 동의해야 연결되고, 아이가 위치 추적을 직접 끄면 보호자에게 알림이 갑니다. 쓰기 전에 왜 쓰는지 아이와 먼저 이야기해 주세요. 알림은 아이가 아니라 아이 폰의 위치로 판단하고, 폰이 켜져 있고 인터넷에 연결돼 있어야 제때 전달됩니다. 도착 알림이 출석이나 안전을 확인해 주지는 않으니, 처음 몇 주는 전화나 메시지로도 함께 확인하세요. 자녀 기기를 등록한 보호자의 체험이나 구독이 끝나면 초대받은 가족을 포함해 모두에게 알림이 멈춥니다.</p>
           </div>
         </div>
+        <aside class="prep-card" aria-label="보호자용 iTrace 설치">
+          <strong class="prep-card__name">보호자 폰에 iTrace 설치</strong>
+          <div class="prep-card__desc">먼저 보호자 폰에 설치하고 아이와 함께 연결해요. 7일 무료 체험 후 월 3,900원부터.</div>
+          <div class="prep-card__links">
+            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.iveandor.itrace" aria-label="Google Play에서 보호자용 iTrace 보기">Google Play</a>
+            <a class="store-link" href="https://apps.apple.com/kr/app/itrace/id6761924543" aria-label="App Store에서 보호자용 iTrace 보기">App Store</a>
+          </div>
+        </aside>
       </section>
 
       <!-- §9 -->

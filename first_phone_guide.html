@@ -48,7 +48,7 @@
       "name": "아이 첫 휴대폰, 사기 전에 정할 것 — 키즈폰·키즈워치·안 쓰는 폰 솔직 비교",
       "description": "아이 첫 휴대폰을 사기 전에 정할 것, 키즈폰·키즈워치·안 쓰는 폰 비교, 통신사의 유해정보 차단 의무, 위치 앱으로 할 수 있는 것과 없는 것",
       "inLanguage": "ko-KR",
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-03",
       "isPartOf": { "@id": "https://itrace.iveandor.com/#website" }
     },
     {
@@ -206,6 +206,7 @@
   .prep-card__links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
   .store-link { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px var(--line-strong); font-size: 12.5px; font-weight: 600; color: var(--ink); }
   .store-link { transition: box-shadow .15s, transform .15s; }
+  .prep-card .store-link { min-height: 44px; }
   .store-link:hover { box-shadow: inset 0 0 0 1.5px var(--ink); transform: translateY(-1px); }
   .store-link svg { width: 13px; height: 13px; color: var(--ink-muted); }
 
@@ -327,6 +328,7 @@
 
   @media (max-width: 1000px) {
     .doc { grid-template-columns: 1fr; gap: 32px; padding: 32px 0 64px; }
+    .toc { position: static; max-height: none; overflow: visible; }
     .toc__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; }
     .toc__aside { display: none; }
   }
@@ -386,7 +388,7 @@
       이 글을 쓴 iTrace는 위치 앱이고 휴대폰이나 통신 요금제를 팔지 않습니다. iTrace에는 통화와 사용 시간 관리 기능이 없으니, 그 기능이 꼭 필요하다면 다른 선택이 맞을 수 있다는 점도 함께 적었습니다.
     </p>
     <div class="ph__meta">
-      <span class="item"><span class="dot"></span>최종 수정일 <strong>2026. 11. 18.</strong></span>
+      <span class="item"><span class="dot"></span>최종 수정일 <strong>2026. 12. 3.</strong></span>
       <span class="item"><span class="dot"></span>대상 <strong>초등학생 보호자</strong></span>
       <span class="item"><span class="dot"></span>출처 <strong>글 끝의 참고 자료</strong></span>
     </div>
@@ -555,6 +557,14 @@
             <p>어떤 기기든 쓰는 시간과 장소, 학교에서는 학교 규칙을 따르기, 늦어질 때 먼저 연락하기처럼 함께 지킬 약속을 정해 두면 좋습니다. 위치를 확인하는 기기라면 언제 위치를 보는지도 아이에게 알려 주세요.</p>
           </div>
         </div>
+        <aside class="prep-card" aria-label="보호자용 iTrace 설치">
+          <strong class="prep-card__name">보호자 폰에 iTrace 설치</strong>
+          <div class="prep-card__desc">먼저 보호자 폰에 설치하고 아이와 함께 연결해요. 7일 무료 체험 후 월 3,900원부터.</div>
+          <div class="prep-card__links">
+            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.iveandor.itrace" aria-label="Google Play에서 보호자용 iTrace 보기">Google Play</a>
+            <a class="store-link" href="https://apps.apple.com/kr/app/itrace/id6761924543" aria-label="App Store에서 보호자용 iTrace 보기">App Store</a>
+          </div>
+        </aside>
       </section>
 
       <!-- §6 -->
